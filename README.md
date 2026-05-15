@@ -1,7 +1,7 @@
 
-# StudentiqAgent — AI Study Assistant
+# Scholaris-AI — AI Study Assistant
 
-**StudentiqAgent** is an AI-powered academic assistant designed to help college students 
+**Scholaris-AI** is an AI-powered academic assistant designed to help college students 
 * 💡 Understand concepts clearly
 * 📝 Generate revision notes
 * ❓ Practice quizzes
